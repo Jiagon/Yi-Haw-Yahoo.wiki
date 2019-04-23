@@ -1,0 +1,6 @@
+- tone down texture from plane
+- People liked the concept and idea
+- UI looks good
+- People enjoy the cards
+- Add more interaction during the game?
+- Tap on enemies during the game
